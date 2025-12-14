@@ -1,4 +1,4 @@
-# accounting-office-management
+# accounting-office-management-public
 
 ## Description
 
